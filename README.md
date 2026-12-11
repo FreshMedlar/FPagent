@@ -117,6 +117,9 @@ FPagent/
 ├── networks.py           # PixelEncoder, TransitionPredictor, PredictorEnsemble, ViabilityClassifier, RewardPredictor
 ├── planner.py            # ActiveInferencePlanner (CEM & MPPI with Pragmatic Reward)
 ├── train.py              # Full 3-phase training lifecycle CLI
+├── arm_collect_rollouts.py  # MuJoCo SO-101 pixel rollouts of random joint commands (see docs/arm-world-model.md)
+├── arm_world_model.py    # Reward-free arm world model: encoder + ensemble dynamics, no reward/viability/planner
+├── docs/arm-world-model.md  # Process, conventions and measured results for the arm adaptation
 └── tests/                # Comprehensive unit and integration test suite
     ├── test_agent_and_integration.py
     ├── test_buffer.py
